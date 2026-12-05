@@ -87,5 +87,33 @@
     "supplied_on": "2026-09-10",
     "match_basis": "CookUnity page image URL",
     "source_image_url": "https://cu-media.imgix.net/meal-service/meals/9912/main_image/9912_Raymundo_Agrazal_chimichanga_00391.jpg?auto=format"
+  },
+  "11610": {
+    "path": "images/11610.jpg",
+    "original_filename": "mission_style_vegetable_burrito.-_garces-1.jpg",
+    "supplied_on": "2026-12-05",
+    "match_basis": "Image from the matching public CookUnity meal page",
+    "source_image_url": "https://cu-media.imgix.net/media/catalog/product/cache/x1200/m/i/mission_style_vegetable_burrito.-_garces-1.jpg?height=800&width=800&fit=crop&format=webp&cs=tinysrgb&lossless=true"
+  },
+  "10792": {
+    "path": "images/10792.jpg",
+    "original_filename": "7545_Meena_Sreenivas_Dal_Makhani_7110.jpg",
+    "supplied_on": "2026-12-05",
+    "match_basis": "Image from the matching public CookUnity meal page",
+    "source_image_url": "https://cu-media.imgix.net/meal-service/meals/7545/main_image/7545_Meena_Sreenivas_Dal_Makhani_7110.jpg?height=800&width=800&fit=crop&format=webp&cs=tinysrgb&lossless=true"
+  },
+  "7503": {
+    "path": "images/7503.jpg",
+    "original_filename": "ID-BCakeNY-Cakes-WB-low-res-0235.jpg",
+    "supplied_on": "2026-12-05",
+    "match_basis": "Image from the matching public CookUnity meal page",
+    "source_image_url": "https://cu-media.imgix.net/meal-service/meals/2785/main_image/ID-BCakeNY-Cakes-WB-low-res-0235.jpg?height=800&width=800&fit=crop&format=webp&cs=tinysrgb&lossless=true"
+  },
+  "10111091": {
+    "path": "images/10111091.jpg",
+    "original_filename": "11099_Aarthi_Sampath_Espresso_Brown_Butter_Chocolate_Chip_Cookie_4206.jpg",
+    "supplied_on": "2026-12-05",
+    "match_basis": "Image from the matching public CookUnity meal page",
+    "source_image_url": "https://cu-media.imgix.net/meal-service/meals/11091/main_image/11099_Aarthi_Sampath_Espresso_Brown_Butter_Chocolate_Chip_Cookie_4206.jpg?height=800&width=800&fit=crop&format=webp&cs=tinysrgb&lossless=true"
   }
 }

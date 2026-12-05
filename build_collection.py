@@ -2,6 +2,7 @@ import json
 import html
 from pathlib import Path
 from additional_recipes import recipes as additional_recipes
+from latest_recipes import recipes as latest_recipes
 
 OUT = Path(__file__).parent
 sources = {s['id']: s for s in json.loads((OUT/'source-details.json').read_text())}
@@ -154,18 +155,27 @@ dict(id='1450', short='Superfood bowl with sweet potato, quinoa & black beans', 
 ]
 
 recipes.extend(additional_recipes)
+recipes.extend(latest_recipes)
 for recipe in recipes:
     recipe['source'] = sources[recipe['id']]
     if recipe['id'] in photos:
         recipe['photo'] = photos[recipe['id']]
 
-intro = (f'{len(recipes)} meals collected from your open CookUnity tabs on September 8 and 10, 2026. '
+intro = (f'{len(recipes)} dishes in an independent CookUnity-inspired home cooking collection, updated December 5, 2026. '
          'The pages provide ingredient labels, meal descriptions, nutrition, and directions for reheating prepared meals. '
          'They do not provide ingredient quantities or recipes for cooking from scratch. '
          'Every home recipe below is an original, untested reconstruction: its quantities, yields, cooking times, '
          'component assignments, and methods are estimates unless explicitly identified as a page detail. '
          'Published nutrition describes the delivered meal only, not these home recipes. '
          'US cups and spoons are used; oven temperatures are Fahrenheit. Salt amounts refer to fine salt.')
+
+def format_nutrition(n):
+    fields = [('portion_g', 'Portion', 'g'), ('calories', 'Calories', 'kcal'),
+              ('protein_g', 'Protein', 'g'), ('carbs_g', 'Carbohydrate', 'g'),
+              ('fat_g', 'Fat', 'g'), ('sugar_g', 'Sugar', 'g')]
+    return '; '.join(f'{label}: ' + (f'{n[key]} {unit}' if n.get(key) is not None else 'not published')
+                     for key, label, unit in fields)
+
 
 md = ['# CookUnity meal collection', '', intro, '', '## Contents', '']
 for i, r in enumerate(recipes, 1):
@@ -177,17 +187,18 @@ for r in recipes:
                *([f'![{s["title"]}]({r["photo"]["path"]})', '', 'Photo from the CookUnity meal listing; the home recipe below is a reconstruction.', ''] if r.get('photo') else []),
                '**What the page establishes:** ' + r['basis'], '',
                '**Published ingredient names** (commercial subingredients omitted; duplicates removed): ' + '; '.join(s['ingredients']) + '.', '',
-               f'**Delivered-meal nutrition:** {n["portion_g"]} g portion; {n["calories"]} kcal; {n["protein_g"]} g protein; {n["carbs_g"]} g carbohydrate; {n["fat_g"]} g fat; {n["sugar_g"]} g sugar.', '',
+               '**Delivered-meal nutrition:** ' + format_nutrition(n) + '.', '',
                '**Page allergen statement:** ' + s['allergens'], '',
+               *(['**Source note:** ' + s['source_note'], ''] if s.get('source_note') else []),
                '### Estimated home recipe — not a published chef recipe', '',
                f'**Yield:** {r["yield_"]} · **Time:** {r["time"]}', ''])
     for name, items in r['groups'].items():
         md.extend([f'**{name}**', ''] + ['- ' + x for x in items] + [''])
     md.extend(['**Method**', ''] + [f'{i}. {x}' for i,x in enumerate(r['steps'],1)])
-    md.extend(['', '**Recipe notes:** ' + r['notes'], '', '**Published reheating directions, paraphrased:** ' + r['reheat'], ''])
+    md.extend(['', '**Recipe notes:** ' + r['notes'], '', '**Delivered-meal reheating / serving notes:** ' + r['reheat'], ''])
 
 md.extend(['## Source and preparation notes', '',
-           'The complete ingredient-label text, including commercial subingredients, is preserved in `source-details.json`. '
+           'Available ingredient-label text is preserved in `source-details.json`; newer public listings provide ingredient names only, without commercial subingredients. Missing nutrition fields are marked not published. '
            'Cooking directions above are independently written. Reheating directions apply to the original delivered meals; '
            'their short heating times should not be used as from-scratch cooking times. '
            'CookUnity gives a shared-facility notice for milk, eggs, fish, shellfish, tree nuts, peanuts, wheat/gluten, soy, and sesame. '
@@ -208,14 +219,14 @@ for index,r in enumerate(recipes,1):
     {photo}
     <p>{e(r['basis'])}</p>
     <details><summary>Published ingredients, nutrition &amp; allergens</summary>
-    <p>{e('; '.join(s['ingredients']))}</p><p class="muted">Commercial subingredients omitted here; the full ingredient label is in source-details.json.</p>
-    <p><b>Delivered meal:</b> {n['portion_g']} g · {n['calories']} kcal · {n['protein_g']} g protein · {n['carbs_g']} g carbs · {n['fat_g']} g fat · {n['sugar_g']} g sugar</p>
-    <p>{e(s['allergens'])}</p></details>
+    <p>{e('; '.join(s['ingredients']))}</p><p class="muted">See source-details.json for available label text and source notes; public listings may omit commercial subingredients.</p>
+    <p><b>Delivered meal:</b> {e(format_nutrition(n))}</p>
+    <p>{e(s['allergens'])}</p><p class="muted">{e(s.get('source_note', ''))}</p></details>
     <h3>Estimated home recipe</h3><p class="muted">Original, untested reconstruction; quantities and methods are estimates.</p>
     <div class="meta"><span>{e(r['yield_'])}</span><span>{e(r['time'])}</span></div>
     <div class="ingredients">{groups}</div><h3>Method</h3><ol>{steps}</ol>
     <p class="note"><b>Recipe notes:</b> {e(r['notes'])}</p>
-    <details><summary>CookUnity reheating directions, paraphrased</summary><p>{e(r['reheat'])}</p></details>
+    <details><summary>Delivered-meal reheating / serving notes</summary><p>{e(r['reheat'])}</p></details>
     <a class="back" href="#top">Back to contents ↑</a></article>''')
 toc=''.join(f'<a href="#meal-{r["id"]}"><span>{i:02d}</span>{e(r["short"])}</a>' for i,r in enumerate(recipes,1))
 page='''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CookUnity · Nine home recipe reconstructions</title>
@@ -224,8 +235,8 @@ page='''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="v
 *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.65 system-ui,-apple-system,sans-serif}main{max-width:1000px;margin:auto;padding:56px 26px}h1,h2{font-family:Georgia,serif;line-height:1.15;letter-spacing:-.025em}h1{font-size:clamp(38px,6vw,64px);max-width:750px;margin:12px 0 24px}h2{font-size:34px;margin:12px 0}h3{margin:30px 0 4px;font-size:22px}h4{margin:18px 0 8px;font-size:16px}.eyebrow{font-size:12px;font-weight:700;letter-spacing:.12em;color:var(--green)}a{color:var(--green);text-underline-offset:3px}header>p{max-width:850px}.muted{color:var(--muted);font-size:14px}.toolbar{display:flex;gap:20px;align-items:center;margin:24px 0}button{background:var(--green);color:white;border:0;border-radius:8px;padding:11px 18px;font:inherit;cursor:pointer}nav{display:grid;grid-template-columns:1fr 1fr;gap:0 28px;margin:26px 0 54px}nav a{display:flex;gap:14px;text-decoration:none;border-bottom:1px solid var(--line);padding:13px 0}nav span{color:var(--muted);font-size:13px;padding-top:3px}article{background:#fff;border:1px solid var(--line);border-radius:14px;padding:32px;margin:28px 0;scroll-margin-top:18px}.meta{display:flex;flex-wrap:wrap;gap:10px 22px;border-block:1px solid var(--line);padding:12px 0;margin:18px 0;font-weight:600;font-size:14px}.ingredients{display:grid;grid-template-columns:1fr 1fr;gap:0 32px}ul,ol{padding-left:23px}li{padding-left:3px;margin:7px 0}ol li{margin:14px 0}details{background:#f4f6f1;border-radius:8px;padding:12px 16px;margin:18px 0}summary{cursor:pointer;font-weight:600}.note{border-left:3px solid #afbd9b;padding:10px 18px;background:#fafbf7}.back{font-size:13px}footer{font-size:14px;color:var(--muted)}@media(max-width:650px){main{padding:30px 16px}article{padding:23px 19px}.ingredients,nav{grid-template-columns:1fr}h2{font-size:29px}}@media print{body{background:#fff;font-size:11pt}main{max-width:none;padding:0}.toolbar,.back{display:none}article{border:0;border-radius:0;padding:0;margin:0;break-before:page}h2{font-size:25pt}h3,h4{break-after:avoid}li,.ingredient-group,.note{break-inside:avoid}nav{margin:20px 0}a{color:inherit}details{background:none;padding:0}.meta{font-size:10pt}.ingredients{gap:0 22px}}
 </style></head><body><main id="top"><header><div class="eyebrow">YOUR CHROME TABS · SEPTEMBER 8, 2026</div><h1>Nine meals.<br>A home cooking collection.</h1><p>'''+e(intro)+'''</p><div class="toolbar"><button onclick="window.print()">Print / Save PDF</button><a href="recipes.md">Markdown recipes</a><a href="source-details.json">Source details</a></div></header><nav aria-label="Recipe contents">'''+toc+'</nav>'+''.join(cards)+'''<footer><p>CookUnity provides a shared-facility notice covering milk, eggs, fish, shellfish, tree nuts, peanuts, wheat/gluten, soy, and sesame. Check the ingredient labels of the products you use at home.</p><p>Source nutrition is for the delivered meals. These home recipes have not been kitchen-tested or nutritionally analyzed.</p></footer></main><script>let wasOpen=[];addEventListener('beforeprint',()=>{wasOpen=[...document.querySelectorAll('details')].map(d=>d.open);document.querySelectorAll('details').forEach(d=>d.open=true)});addEventListener('afterprint',()=>document.querySelectorAll('details').forEach((d,i)=>d.open=wasOpen[i]));</script></body></html>'''
 page = page.replace('Nine home recipe reconstructions', f'{len(recipes)} home recipe reconstructions')
-page = page.replace('Nine meals.', f'{len(recipes)} meals.')
-page = page.replace('YOUR CHROME TABS · SEPTEMBER 8, 2026', 'YOUR CHROME TABS · UPDATED SEPTEMBER 10, 2026')
+page = page.replace('Nine meals.', f'{len(recipes)} dishes.')
+page = page.replace('YOUR CHROME TABS · SEPTEMBER 8, 2026', 'HOME COOKING COLLECTION · UPDATED DECEMBER 5, 2026')
 page = page.replace('</style>', '''
 .meal-photo{margin:24px 0}.meal-photo img{display:block;width:100%;max-height:430px;object-fit:contain;background:#fafaf8;border-radius:10px}.meal-photo figcaption{font-size:12px;color:var(--muted);margin-top:7px}.toolbar{flex-wrap:wrap}
 @media print{.meal-photo{break-inside:avoid;margin:12px 0}.meal-photo img{max-height:230px}.meal-photo figcaption{font-size:9pt}}

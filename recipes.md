@@ -1,6 +1,6 @@
 # CookUnity meal collection
 
-14 meals collected from your open CookUnity tabs on September 8 and 10, 2026. The pages provide ingredient labels, meal descriptions, nutrition, and directions for reheating prepared meals. They do not provide ingredient quantities or recipes for cooking from scratch. Every home recipe below is an original, untested reconstruction: its quantities, yields, cooking times, component assignments, and methods are estimates unless explicitly identified as a page detail. Published nutrition describes the delivered meal only, not these home recipes. US cups and spoons are used; oven temperatures are Fahrenheit. Salt amounts refer to fine salt.
+18 dishes in an independent CookUnity-inspired home cooking collection, updated December 5, 2026. The pages provide ingredient labels, meal descriptions, nutrition, and directions for reheating prepared meals. They do not provide ingredient quantities or recipes for cooking from scratch. Every home recipe below is an original, untested reconstruction: its quantities, yields, cooking times, component assignments, and methods are estimates unless explicitly identified as a page detail. Published nutrition describes the delivered meal only, not these home recipes. US cups and spoons are used; oven temperatures are Fahrenheit. Salt amounts refer to fine salt.
 
 ## Contents
 
@@ -18,6 +18,10 @@
 12. [Sun-dried tomato pesto rigatoni & Brussels sprouts](#meal-5506)
 13. [Vegan chorizo chili mac & cheese](#meal-6642)
 14. [Griddled veggie chimichangas with roasted potatoes](#meal-13348)
+15. [Mission-style vegetable burrito](#meal-11610)
+16. [Spicy dal makhani, cumin rice & mango salad](#meal-10792)
+17. [Pumpkin spice cake jars with cream cheese frosting](#meal-7503)
+18. [Espresso brown butter chocolate chip cookies](#meal-10111091)
 
 <a id="meal-11577"></a>
 ## Spicy Chipotle Black Bean & Tofu Tacos with Cashew Crema & Cilantro-Lime Slaw
@@ -32,7 +36,7 @@ Photo from the CookUnity meal listing; the home recipe below is a reconstruction
 
 **Published ingredient names** (commercial subingredients omitted; duplicates removed): Flour Tortilla; Canned Black Beans; Canned Tomatoes; Organic Tofu; Cabbage; Onion; Cashews; Lime; Chipotle in Adobo; Red Onion; Lime Juice; Extra Virgin Olive Oil; Lemon Juice; Organic Cilantro; Tomato Paste; Garlic; Himalayan Pink Salt; Nutritional Yeast; Paprika; Cumin; Organic Granulated Garlic; Oregano; Bay Leaf.
 
-**Delivered-meal nutrition:** 433 g portion; 700 kcal; 24 g protein; 88 g carbohydrate; 30 g fat; 12 g sugar.
+**Delivered-meal nutrition:** Portion: 433 g; Calories: 700 kcal; Protein: 24 g; Carbohydrate: 88 g; Fat: 30 g; Sugar: 12 g.
 
 **Page allergen statement:** Contains cashews, cereals containing gluten, wheat, soybeans.
 
@@ -86,7 +90,7 @@ Photo from the CookUnity meal listing; the home recipe below is a reconstruction
 
 **Recipe notes:** The page gives no component quantities. Start with one chipotle for moderate heat; the second makes the filling hotter. These servings are not matched to the delivered meal’s portion or nutrition.
 
-**Published reheating directions, paraphrased:** For the delivered meal: separate sauce, slaw, lime, and tortillas. Heat filling at 350°F for 10–15 minutes, or microwave about 2 minutes until hot. Microwave tortillas about 20 seconds, then assemble with the cold toppings.
+**Delivered-meal reheating / serving notes:** For the delivered meal: separate sauce, slaw, lime, and tortillas. Heat filling at 350°F for 10–15 minutes, or microwave about 2 minutes until hot. Microwave tortillas about 20 seconds, then assemble with the cold toppings.
 
 
 <a id="meal-3355"></a>
@@ -102,7 +106,7 @@ Photo from the CookUnity meal listing; the home recipe below is a reconstruction
 
 **Published ingredient names** (commercial subingredients omitted; duplicates removed): Heavy Cream; Poblano Peppers; Corn Tortilla; Jalapeno Peppers; Plum Tomato; Corn; Diced Canned Tomatoes; Canned Black Beans; Basmati Rice; Onion; Kale; Tri-color Quinoa; Cream Cheese; Oaxacan Cheese; Pepperjack Cheese; White Cheddar Cheese; Cilantro; Chipotle in Adobo; Extra Virgin Olive Oil; Garlic; Cotija Cheese; Cumin; Kosher Salt; Red Bell Pepper; Lemon Juice; Oil Blend; Cayenne Pepper; Avocado Oil; Monosodium Glutamate; Oregano; Bay Leaf; Vegetable Base.
 
-**Delivered-meal nutrition:** 397 g portion; 720 kcal; 19 g protein; 66 g carbohydrate; 41 g fat; 9 g sugar.
+**Delivered-meal nutrition:** Portion: 397 g; Calories: 720 kcal; Protein: 19 g; Carbohydrate: 66 g; Fat: 41 g; Sugar: 9 g.
 
 **Page allergen statement:** Contains milk, soybeans, celery.
 
@@ -165,7 +169,7 @@ Photo from the CookUnity meal listing; the home recipe below is a reconstruction
 
 **Recipe notes:** The page refers to multiple sauce cups without identifying their separate formulas. This reconstruction uses one chipotle cream. Pepper jack follows the ingredient label; Monterey Jack is named in the description. The home version simplifies commercial oil blends and seasoning additives.
 
-**Published reheating directions, paraphrased:** For the delivered meal: remove sauce cups and packaging film. Oven: 350°F for 12–15 minutes. Microwave: vent film and heat 2–3 minutes. Add sauces afterward.
+**Delivered-meal reheating / serving notes:** For the delivered meal: remove sauce cups and packaging film. Oven: 350°F for 12–15 minutes. Microwave: vent film and heat 2–3 minutes. Add sauces afterward.
 
 
 <a id="meal-11104"></a>
@@ -181,7 +185,7 @@ Photo from the CookUnity meal listing; the home recipe below is a reconstruction
 
 **Published ingredient names** (commercial subingredients omitted; duplicates removed): Diced Canned Tomatoes; Rigatoni; Eggplant; Panko Breadcrumbs; Onion; Pumpkin Puree; Baby Spinach; Extra Virgin Olive Oil; Cashews; Green Lentils; Tomato Paste; Vodka; Canned Roasted Red Peppers; Basil; Garlic; Nutritional Yeast; Italian Parsley; Canola Oil; Coconut Sugar; Onion Powder; Himalayan Pink Salt; Chives; Black Pepper; Bay Leaf; Garlic Powder; Oregano; Crushed Red Pepper; Kosher Salt.
 
-**Delivered-meal nutrition:** 383 g portion; 660 kcal; 21 g protein; 88 g carbohydrate; 24 g fat; 11 g sugar.
+**Delivered-meal nutrition:** Portion: 383 g; Calories: 660 kcal; Protein: 21 g; Carbohydrate: 88 g; Fat: 24 g; Sugar: 11 g.
 
 **Page allergen statement:** Contains cashews, cereals containing gluten, wheat.
 
@@ -241,7 +245,7 @@ Photo from the CookUnity meal listing; the home recipe below is a reconstruction
 
 **Recipe notes:** Pumpkin and lentils help bind the eggplant, but moisture varies; the panko adjustment is an estimated home technique. This recipe has not been kitchen-tested. The listed vodka can be omitted and replaced with water for a different, alcohol-free sauce.
 
-**Published reheating directions, paraphrased:** For the delivered meal: chop the spinach and stir it into the pasta. Heat without film at 350°F for 8–10 minutes, or microwave with vented film for about 2 minutes, until hot.
+**Delivered-meal reheating / serving notes:** For the delivered meal: chop the spinach and stir it into the pasta. Heat without film at 350°F for 8–10 minutes, or microwave with vented film for about 2 minutes, until hot.
 
 
 <a id="meal-6641"></a>
@@ -257,7 +261,7 @@ Photo from the CookUnity meal listing; the home recipe below is a reconstruction
 
 **Published ingredient names** (commercial subingredients omitted; duplicates removed): Brown Rice Tortilla; Plum Tomato; Vegan Cheddar Cheese; Vegan Parmesan; Vegan Sour Cream; Whole Canned Tomatoes; Impossible Meat; Vegan Chorizo; Black Beans; Onion; Red Onion; Cilantro; Chipotle in Adobo; Tomato Paste; Lime Juice; Oil Blend; Garlic; Kosher Salt; Jalapeno Peppers; Serrano Peppers; Black Pepper; Cumin; Mexican Oregano; Tajin Spice.
 
-**Delivered-meal nutrition:** 341 g portion; 530 kcal; 16 g protein; 63 g carbohydrate; 25 g fat; 5 g sugar.
+**Delivered-meal nutrition:** Portion: 341 g; Calories: 530 kcal; Protein: 16 g; Carbohydrate: 63 g; Fat: 25 g; Sugar: 5 g.
 
 **Page allergen statement:** Contains soybeans, mustard.
 
@@ -311,7 +315,7 @@ Photo from the CookUnity meal listing; the home recipe below is a reconstruction
 
 **Recipe notes:** Choose gluten-free tortillas and check the meat substitutes if you want the home version to follow the page’s “No Gluten Added” specification. Component proportions are estimated; the source does not state the ratio of its two meat substitutes.
 
-**Published reheating directions, paraphrased:** For the delivered meal: set both sauces aside. Put quesadilla on a baking sheet at 350°F for 13–15 minutes. Alternatively microwave in its vented container for 3–4 minutes, adding 30-second intervals as needed. Serve with the reserved cold sauces.
+**Delivered-meal reheating / serving notes:** For the delivered meal: set both sauces aside. Put quesadilla on a baking sheet at 350°F for 13–15 minutes. Alternatively microwave in its vented container for 3–4 minutes, adding 30-second intervals as needed. Serve with the reserved cold sauces.
 
 
 <a id="meal-9721"></a>
@@ -327,7 +331,7 @@ Photo from the CookUnity meal listing; the home recipe below is a reconstruction
 
 **Published ingredient names** (commercial subingredients omitted; duplicates removed): Canned Tomatoes; Penne; Heavy Cream; Butter; American Grana Cheese; Oil Blend; Shallot; Onion; Garlic; Kosher Salt; Extra Virgin Olive Oil; Sugar; Basil; Crushed Red Pepper; Black Pepper.
 
-**Delivered-meal nutrition:** 383 g portion; 850 kcal; 21 g protein; 74 g carbohydrate; 51 g fat; 11 g sugar.
+**Delivered-meal nutrition:** Portion: 383 g; Calories: 850 kcal; Protein: 21 g; Carbohydrate: 74 g; Fat: 51 g; Sugar: 11 g.
 
 **Page allergen statement:** Contains milk, cereals containing gluten, wheat.
 
@@ -372,7 +376,7 @@ Photo from the CookUnity meal listing; the home recipe below is a reconstruction
 
 **Recipe notes:** Equal red/white sauce proportions are stated by CookUnity; ingredient amounts and sauce preparation here are estimated. If vegetarian rennet matters to you, select a grana-style cheese explicitly labeled accordingly.
 
-**Published reheating directions, paraphrased:** For the delivered meal: keep the cheese cup aside. Cover with foil and heat at 350°F for 12–15 minutes, stirring halfway. Or microwave with vented film for 2–3 minutes, stirring halfway. Add cheese after heating.
+**Delivered-meal reheating / serving notes:** For the delivered meal: keep the cheese cup aside. Cover with foil and heat at 350°F for 12–15 minutes, stirring halfway. Or microwave with vented film for 2–3 minutes, stirring halfway. Add cheese after heating.
 
 
 <a id="meal-12797"></a>
@@ -384,15 +388,11 @@ Chef: **Sergio Tominaga** · [CookUnity source](https://subscription.cookunity.c
 
 Photo from the CookUnity meal listing; the home recipe below is a reconstruction.
 
-![CookUnity package label for Heart of Palm Quinoa Salad](images/12797-label.jpeg)
-
-Package label photo supplied October 4, 2026.
-
 **What the page establishes:** The page describes ponzu-marinated quinoa, hearts of palm, tomatoes, cucumber, crisp fried quinoa, and cucumber-tofu dressing. The label also includes edamame, black beans, vegan feta, lettuce, mint, yuzu, kombu, and shiitake.
 
 **Published ingredient names** (commercial subingredients omitted; duplicates removed): Tri-color Quinoa; Hearts of Palm; Edamame; Cherry Tomato; Canned Black Beans; Cucumber; Vegan Feta; Silken Firm Tofu; Vegan Mayonnaise; Iceberg Lettuce; White Vinegar; Light Soy Sauce; Mint; Mirin; Yellow Mustard; Yuzu Juice; Garlic; Seasoned Rice Wine Vinegar; Black Pepper; Kosher Salt; Cumin; Monosodium Glutamate; Kombu; Shiitake Mushroom.
 
-**Delivered-meal nutrition:** 412 g portion; 570 kcal; 21 g protein; 61 g carbohydrate; 27 g fat; 5 g sugar.
+**Delivered-meal nutrition:** Portion: 412 g; Calories: 570 kcal; Protein: 21 g; Carbohydrate: 61 g; Fat: 27 g; Sugar: 5 g.
 
 **Page allergen statement:** Contains cereals containing gluten, wheat, soybeans, mustard.
 
@@ -451,7 +451,7 @@ Package label photo supplied October 4, 2026.
 
 **Recipe notes:** The source does not assign every seasoning to a component. Ponzu, dressing ratios, and the skillet method for crisp quinoa are reconstructions. The listed soy sauce contains wheat. Lemon in place of yuzu and oil for the topping are explicitly identified home choices.
 
-**Published reheating directions, paraphrased:** The delivered salad is intended to be served chilled: remove packaging and the sauce cup, then add dressing. The page gives no heating step.
+**Delivered-meal reheating / serving notes:** The delivered salad is intended to be served chilled: remove packaging and the sauce cup, then add dressing. The page gives no heating step.
 
 
 <a id="meal-10053"></a>
@@ -467,7 +467,7 @@ Photo from the CookUnity meal listing; the home recipe below is a reconstruction
 
 **Published ingredient names** (commercial subingredients omitted; duplicates removed): Tofu; Avocado; Basmati Rice; Canned Black Beans; Red Bell Pepper; Canned Corn; Yellow Bell Pepper; Lemon Juice; Light Brown Sugar; Sriracha; Extra Virgin Olive Oil; Corn Starch; Cilantro; Oil Blend; Kosher Salt; Chili Powder; Garlic Powder; Onion Powder.
 
-**Delivered-meal nutrition:** 369 g portion; 540 kcal; 20 g protein; 69 g carbohydrate; 21 g fat; 13 g sugar.
+**Delivered-meal nutrition:** Portion: 369 g; Calories: 540 kcal; Protein: 20 g; Carbohydrate: 69 g; Fat: 21 g; Sugar: 13 g.
 
 **Page allergen statement:** Contains soybeans.
 
@@ -520,7 +520,7 @@ Photo from the CookUnity meal listing; the home recipe below is a reconstruction
 
 **Recipe notes:** The glaze is inferred from the listed sriracha, sugar, and lemon; the page does not say how they are used. Lemon follows the ingredient label. Quantities are estimated and do not reproduce the published packaged-meal nutrition.
 
-**Published reheating directions, paraphrased:** For the delivered meal: reserve the sauce. Heat at 350°F for 12–15 minutes with film removed, or microwave with vented film for 2–3 minutes. Add avocado sauce after heating.
+**Delivered-meal reheating / serving notes:** For the delivered meal: reserve the sauce. Heat at 350°F for 12–15 minutes with film removed, or microwave with vented film for 2–3 minutes. Add avocado sauce after heating.
 
 
 <a id="meal-12845"></a>
@@ -536,7 +536,7 @@ Photo from the CookUnity meal listing; the home recipe below is a reconstruction
 
 **Published ingredient names** (commercial subingredients omitted; duplicates removed): Fettuccine; Canned Tomato; Brown Lentils; Organic Feta Cheese; Extra Virgin Olive Oil; Red Bell Pepper; Onion; Tomato Paste; White Wine; Organic Parsley; Garlic; Sweet Paprika; Kosher Salt; Black Pepper; Chili Powder; Oregano; Bay Leaf.
 
-**Delivered-meal nutrition:** 409 g portion; 780 kcal; 25 g protein; 102 g carbohydrate; 28 g fat; 8 g sugar.
+**Delivered-meal nutrition:** Portion: 409 g; Calories: 780 kcal; Protein: 25 g; Carbohydrate: 102 g; Fat: 28 g; Sugar: 8 g.
 
 **Page allergen statement:** Contains milk, cereals containing gluten, wheat.
 
@@ -581,7 +581,7 @@ Photo from the CookUnity meal listing; the home recipe below is a reconstruction
 
 **Recipe notes:** The page’s description calls this vegan, but its label explicitly lists dairy feta and milk as an allergen, and its specification says vegetarian. This reconstruction uses dairy feta to follow the label. To make a vegan adaptation, use vegan feta and confirm the pasta and wine suit that preference.
 
-**Published reheating directions, paraphrased:** For the delivered meal: reserve the cheese. Cover the tray with foil and heat at 350°F for 12–15 minutes, stirring halfway. Or microwave with vented film for 2–3 minutes, stirring halfway. Add cheese at the end.
+**Delivered-meal reheating / serving notes:** For the delivered meal: reserve the cheese. Cover the tray with foil and heat at 350°F for 12–15 minutes, stirring halfway. Or microwave with vented film for 2–3 minutes, stirring halfway. Add cheese at the end.
 
 
 <a id="meal-1450"></a>
@@ -597,7 +597,7 @@ Photo from the CookUnity meal listing; the home recipe below is a reconstruction
 
 **Published ingredient names** (commercial subingredients omitted; duplicates removed): Sweet Potatoes; Plum Tomato; Canned Black Beans; Tri-color Quinoa; Extra Virgin Olive Oil; Red Onion; Spinach; White Balsamic Vinegar; Pumpkin Seeds; Onion; Organic Jalapeno Peppers; Kosher Salt; Organic Cilantro; Chili Powder; Cumin; Black Pepper.
 
-**Delivered-meal nutrition:** 412 g portion; 520 kcal; 13 g protein; 65 g carbohydrate; 24 g fat; 10 g sugar.
+**Delivered-meal nutrition:** Portion: 412 g; Calories: 520 kcal; Protein: 13 g; Carbohydrate: 65 g; Fat: 24 g; Sugar: 10 g.
 
 **Page allergen statement:** No separate “Contains” statement was shown in the captured page.
 
@@ -643,7 +643,7 @@ Photo from the CookUnity meal listing; the home recipe below is a reconstruction
 
 **Recipe notes:** The page does not identify the zesty sauce by name or supply a formula. The cilantro–white balsamic dressing is a proposed reconstruction based on the listed ingredients.
 
-**Published reheating directions, paraphrased:** The delivered bowl’s instructions call for removing packaging and adding sauce, with no heating step.
+**Delivered-meal reheating / serving notes:** The delivered bowl’s instructions call for removing packaging and adding sauce, with no heating step.
 
 
 <a id="meal-ii-137539908"></a>
@@ -659,7 +659,7 @@ Photo from the CookUnity meal listing; the home recipe below is a reconstruction
 
 **Published ingredient names** (commercial subingredients omitted; duplicates removed): Yukon Potatoes; Canned Organic Chickpeas; Sauerkraut; Green Beans; Red Onion; Extra Virgin Olive Oil; Organic Kale; Pumpkin Seeds; Sunflower Seeds; Lemon Juice; Whole Grain Mustard; Organic Parsley; Dill; Himalayan Pink Salt; Black Pepper; Granulated Garlic; Kosher Salt.
 
-**Delivered-meal nutrition:** 412 g portion; 590 kcal; 14 g protein; 43 g carbohydrate; 41 g fat; 6 g sugar.
+**Delivered-meal nutrition:** Portion: 412 g; Calories: 590 kcal; Protein: 14 g; Carbohydrate: 43 g; Fat: 41 g; Sugar: 6 g.
 
 **Page allergen statement:** Contains mustard.
 
@@ -705,7 +705,7 @@ Photo from the CookUnity meal listing; the home recipe below is a reconstruction
 
 **Recipe notes:** Dressing proportions and component amounts are estimated. Whole grain Dijon follows both the title and ingredient label. The source URL identifies a dated inventory listing for October 3, 2026; no numeric product ID was visible in the URL.
 
-**Published reheating directions, paraphrased:** The delivered meal is served cold. The page specifies no heating step.
+**Delivered-meal reheating / serving notes:** The delivered meal is served cold. The page specifies no heating step.
 
 
 <a id="meal-3621"></a>
@@ -721,7 +721,7 @@ Photo from the CookUnity meal listing; the home recipe below is a reconstruction
 
 **Published ingredient names** (commercial subingredients omitted; duplicates removed): Rigatoni; Crimini Mushroom; Cherry Tomato; Organic Kale; Extra Virgin Olive Oil; Almonds; Basil; Lemon Juice; Nutritional Yeast; Himalayan Pink Salt; Garlic; Granulated Garlic; Kosher Salt.
 
-**Delivered-meal nutrition:** 412 g portion; 900 kcal; 25 g protein; 82 g carbohydrate; 56 g fat; 8 g sugar.
+**Delivered-meal nutrition:** Portion: 412 g; Calories: 900 kcal; Protein: 25 g; Carbohydrate: 82 g; Fat: 56 g; Sugar: 8 g.
 
 **Page allergen statement:** Contains almonds, cereals containing gluten, wheat.
 
@@ -763,7 +763,7 @@ Photo from the CookUnity meal listing; the home recipe below is a reconstruction
 
 **Recipe notes:** The source specifies roasted kale, so this reconstruction briefly roasts it before blending. Roast times, quantities, and pesto texture adjustments are estimated. The published 900 calories are for the delivered meal, not a serving of this home version.
 
-**Published reheating directions, paraphrased:** For the delivered meal: remove the film and heat at 350°F for 12–15 minutes, or microwave with vented film for 2–3 minutes. Stir halfway and add a spoonful of water if the pasta seems dry.
+**Delivered-meal reheating / serving notes:** For the delivered meal: remove the film and heat at 350°F for 12–15 minutes, or microwave with vented film for 2–3 minutes. Stir halfway and add a spoonful of water if the pasta seems dry.
 
 
 <a id="meal-5506"></a>
@@ -779,7 +779,7 @@ Photo from the CookUnity meal listing; the home recipe below is a reconstruction
 
 **Published ingredient names** (commercial subingredients omitted; duplicates removed): Brussel Sprouts; Rigatoni; Extra Virgin Olive Oil; Sun Dried Tomatoes; Almonds; Lemon Juice; Basil; Nutritional Yeast; Garlic; Himalayan Pink Salt; Italian Parsley; Kosher Salt.
 
-**Delivered-meal nutrition:** 383 g portion; 880 kcal; 26 g protein; 90 g carbohydrate; 50 g fat; 6 g sugar.
+**Delivered-meal nutrition:** Portion: 383 g; Calories: 880 kcal; Protein: 26 g; Carbohydrate: 90 g; Fat: 50 g; Sugar: 6 g.
 
 **Page allergen statement:** Contains almonds, cereals containing gluten, wheat, sulphur dioxide and sulphites.
 
@@ -819,7 +819,7 @@ Photo from the CookUnity meal listing; the home recipe below is a reconstruction
 
 **Recipe notes:** The label does not identify whether the sun-dried tomatoes are oil-packed; that is a home choice. It lists sulphur dioxide and sulphites as allergens in addition to almonds and wheat. Unrelated customer reviews on the page were excluded from recipe development.
 
-**Published reheating directions, paraphrased:** For the delivered meal: heat with film removed at 350°F for 12–15 minutes, or microwave with vented film for 2–3 minutes. Stir halfway and add a spoonful of water if dry.
+**Delivered-meal reheating / serving notes:** For the delivered meal: heat with film removed at 350°F for 12–15 minutes, or microwave with vented film for 2–3 minutes. Stir halfway and add a spoonful of water if dry.
 
 
 <a id="meal-6642"></a>
@@ -835,7 +835,7 @@ Photo from the CookUnity meal listing; the home recipe below is a reconstruction
 
 **Published ingredient names** (commercial subingredients omitted; duplicates removed): Fusilli; Vegan Cheddar Cheese; Potato; Plum Tomato; Whole Canned Tomatoes; Carrots; Panko Breadcrumbs; Vegan Parmesan; Impossible Meat; Vegan Chorizo; Oil Blend; Black Beans; Nutritional Yeast; Onion; Red Onion; Lemon Juice; Cilantro; Chipotle in Adobo; Tomato Paste; Corn Starch; Lime Juice; Kosher Salt; Garlic; Jalapeno Peppers; Serrano Peppers; Garlic Powder; Black Pepper; Sweet Paprika; Onion Powder; Cumin; Mexican Oregano.
 
-**Delivered-meal nutrition:** 383 g portion; 740 kcal; 21 g protein; 111 g carbohydrate; 26 g fat; 5 g sugar.
+**Delivered-meal nutrition:** Portion: 383 g; Calories: 740 kcal; Protein: 21 g; Carbohydrate: 111 g; Fat: 26 g; Sugar: 5 g.
 
 **Page allergen statement:** Contains wheat, soybeans, mustard.
 
@@ -901,7 +901,7 @@ Photo from the CookUnity meal listing; the home recipe below is a reconstruction
 
 **Recipe notes:** The potato-carrot sauce is inferred from the ingredients; CookUnity does not publish its sauce formula or the ratio of the two meat substitutes. These are generous home portions, not replicas of the delivered 383 g portion. Ingredient amounts and baking instructions are untested estimates.
 
-**Published reheating directions, paraphrased:** For the delivered meal: remove the condiment cups, add the breadcrumb topping, and heat with film removed at 350°F for 12–15 minutes. Alternatively add crumbs and microwave with vented film for 3–4 minutes. Add pico de gallo after heating.
+**Delivered-meal reheating / serving notes:** For the delivered meal: remove the condiment cups, add the breadcrumb topping, and heat with film removed at 350°F for 12–15 minutes. Alternatively add crumbs and microwave with vented film for 3–4 minutes. Add pico de gallo after heating.
 
 
 <a id="meal-13348"></a>
@@ -917,7 +917,7 @@ Photo from the CookUnity meal listing; the home recipe below is a reconstruction
 
 **Published ingredient names** (commercial subingredients omitted; duplicates removed): Flour Tortilla; Potato; Canned Black Beans; Onion; Canned Roasted Red Peppers; Corn; Mild Cheddar Cheese; Avocado; Mayonnaise; Oil Blend; Lemon Juice; Garlic; Taco Seasoning; Kosher Salt; Canola Oil; Black Pepper; Italian Herb Seasoning.
 
-**Delivered-meal nutrition:** 412 g portion; 800 kcal; 24 g protein; 82 g carbohydrate; 44 g fat; 10 g sugar.
+**Delivered-meal nutrition:** Portion: 412 g; Calories: 800 kcal; Protein: 24 g; Carbohydrate: 82 g; Fat: 44 g; Sugar: 10 g.
 
 **Page allergen statement:** Contains milk, eggs, barley, wheat, soybeans.
 
@@ -967,8 +967,270 @@ Photo from the CookUnity meal listing; the home recipe below is a reconstruction
 
 **Recipe notes:** The home method follows the description’s griddled preparation. Mayonnaise and cheddar make this a vegetarian recipe with egg and dairy, rather than vegan. Quantities, seasonings, and sauce ratios are estimated.
 
-**Published reheating directions, paraphrased:** For the delivered meal: reserve the sauce cup. Heat with film removed at 350°F for 12–15 minutes, or microwave with vented film for 2–3 minutes. Serve the sauce as a dip.
+**Delivered-meal reheating / serving notes:** For the delivered meal: reserve the sauce cup. Heat with film removed at 350°F for 12–15 minutes, or microwave with vented film for 2–3 minutes. Serve the sauce as a dip.
+
+
+<a id="meal-11610"></a>
+## Mission-Style Vegetable Burrito
+
+Chef: **Jose Garces** · [CookUnity source](https://www.cookunity.com/meals/ny-mission-style-vegie-burrito)
+
+![Mission-Style Vegetable Burrito](images/11610.jpg)
+
+Photo from the CookUnity meal listing; the home recipe below is a reconstruction.
+
+**What the page establishes:** The listing describes roasted tofu, mushrooms, kale, and butternut squash with adobo seasoning, rice, black beans, sofrito, three cheeses, salsa verde, and Mexican crema in a griddled flour tortilla.
+
+**Published ingredient names** (commercial subingredients omitted; duplicates removed): Mexican Crema; Flour Tortilla; Pepperjack Cheese; Cayenne Powder; Ancho Powder; Red Bell Pepper; Oaxacan Cheese; Tomatillo; White Cheddar Cheese; Crimini Mushroom; Lime Juice; Kale; Chipotle in Adobo; Tofu; Espelette Pepper; Jalapeno Peppers; Monosodium Glutamate; Clove; Kosher Salt; Basmati Rice; Onion; Sugar; Sweet Paprika; Cinnamon; Garlic; Cilantro; Cumin; Black Pepper; Vegetable Base; Butternut Squash; Avocado Oil; Allspice; Oregano; Canned Black Beans; Extra Virgin Olive Oil; Butter; Brown Sugar; Bay Leaf; Canola and Olive Oil Blend.
+
+**Delivered-meal nutrition:** Portion: not published; Calories: 971 kcal; Protein: 29 g; Carbohydrate: 99 g; Fat: 54.6 g; Sugar: not published.
+
+**Page allergen statement:** Contains milk, soybeans, celery, wheat, cereals containing gluten (Barley).
+
+**Source note:** Public New York listing. Portion weight, sugar, and detailed reheating instructions were not available in the retrieved page; nutrition is for this published listing, not the home recipe.
+
+### Estimated home recipe — not a published chef recipe
+
+**Yield:** 4 large burritos · **Time:** About 65 minutes, plus 15 minutes to press tofu
+
+**Roasted filling**
+
+- 8 oz (225 g) firm tofu, drained, pressed, and diced
+- 2 cups peeled butternut squash in ½-inch cubes
+- 8 oz (225 g) cremini mushrooms, sliced
+- 2 cups chopped kale, thick stems removed
+- 2 tbsp olive oil
+- 1 tsp ground cumin
+- 1 tsp dried oregano
+- ½ tsp sweet paprika
+- ¼ tsp fine salt
+- ¼ tsp black pepper
+- Small pinch each ground allspice and cinnamon
+
+**Rice, beans, and assembly**
+
+- ½ cup dry basmati rice, rinsed
+- 1 cup water, or amount specified by rice package
+- 1 tbsp olive oil
+- ½ onion, finely diced
+- ½ red bell pepper, finely diced
+- 2 garlic cloves, minced
+- 1 tsp minced chipotle in adobo
+- 1 can (15 oz) black beans, drained and rinsed
+- 2 tbsp water for beans
+- Salt to taste
+- 4 extra-large flour tortillas, about 12 inches
+- ⅓ cup each shredded pepper jack, white cheddar, and Oaxaca cheese
+- 2 tsp oil for griddling
+- ½ cup Mexican crema for serving
+
+**Salsa verde**
+
+- 8 oz (225 g) tomatillos, husked and rinsed
+- ½ jalapeño, seeded for less heat
+- ¼ onion, cut into wedges
+- 1 garlic clove, peeled
+- ¼ cup cilantro leaves
+- 1 tbsp lime juice
+- ¼ tsp fine salt, then to taste
+
+**Method**
+
+1. Heat oven to 425°F. Toss squash, tofu, and mushrooms with filling oil and seasonings. Spread on a large sheet, using two if crowded. Roast 25–35 minutes, turning halfway, until squash is tender. Add kale for the last 5 minutes and stir so it wilts without burning.
+2. Meanwhile, simmer rice with its water according to the package. Rest covered off heat for 5 minutes. Heat 1 tbsp oil in a skillet; soften diced onion and bell pepper for 6–8 minutes. Add garlic and chipotle for 30 seconds, then beans and 2 tbsp water. Simmer 5 minutes, mash a few beans, and season to taste.
+3. Place tomatillos, jalapeño, onion wedges, and garlic in a saucepan and just cover with water. Simmer 8–10 minutes until tomatillos soften. Drain, let cool briefly, then blend with cilantro, lime, and salt. Leave slightly textured; taste before adding more salt.
+4. Warm tortillas until pliable. Divide rice, beans, roasted filling, and cheeses among them, leaving a generous border. Fold sides inward, then roll tightly from the bottom. If your tortillas are smaller, make extra burritos rather than overfilling.
+5. Brush a skillet with griddling oil. Cook burritos in batches over medium-low heat, seam-side down first, for 3–4 minutes per side, until browned and the filling is hot. Serve salsa verde and crema separately.
+
+**Recipe notes:** The adobo blend, sofrito, salsa, quantities, and cooking method are original untested estimates, not Jose Garces’s formulas. This simplified home blend does not reproduce every listed spice or commercial additive. Contains dairy, soy, and wheat; cheese rennet and tortilla ingredients vary by brand.
+
+**Delivered-meal reheating / serving notes:** Detailed reheating directions were not available in the retrieved public page. Follow the instructions on your delivered package; the home method below is not a reheating guide.
+
+
+<a id="meal-10792"></a>
+## Spicy Dal Makhani & Cumin-Basmati Rice
+
+Chef: **Meena Sreenivas** · [CookUnity source](https://www.cookunity.com/meals/ny-sreenivas-**dal-makhani)
+
+![Spicy Dal Makhani & Cumin-Basmati Rice](images/10792.jpg)
+
+Photo from the CookUnity meal listing; the home recipe below is a reconstruction.
+
+**What the page establishes:** The listing pairs creamy black lentils and kidney beans in spiced tomato sauce with cumin basmati rice and mango salad. Ginger, garlic, garam masala, cream, butter, mustard seeds, curry leaf, and fenugreek appear in the ingredient names.
+
+**Published ingredient names** (commercial subingredients omitted; duplicates removed): Cayenne Powder; Canned Tomato; Black Lentils; Ginger; Thai Green Peppers; Kosher Salt; Basmati Rice; Heavy Cream; Mustard Seeds; Red Kidney Beans; Garlic; Tomato Puree; Curry Leaf; Garam Masala; Cumin; Garlic Powder; Avocado Oil; Red Onion; Fenugreek; Butter; Turmeric; Canola and Olive Oil Blend; Mango.
+
+**Delivered-meal nutrition:** Portion: not published; Calories: 716 kcal; Protein: 17 g; Carbohydrate: 88 g; Fat: 33.5 g; Sugar: not published.
+
+**Page allergen statement:** Contains milk, mustard.
+
+**Source note:** Public New York listing. Portion weight, sugar, and detailed reheating instructions were not available in the retrieved page; nutrition is for this published listing, not the home recipe.
+
+### Estimated home recipe — not a published chef recipe
+
+**Yield:** 4 servings · **Time:** About 2 hours, plus overnight soaking
+
+**Dal**
+
+- ¾ cup dry whole black urad dal, rinsed and soaked overnight in plenty of water
+- 4 cups fresh water for simmering, plus more as needed
+- 1 cup canned kidney beans, drained and rinsed (not dry beans)
+- 2 tbsp butter
+- ½ red onion, finely diced
+- 3 garlic cloves, minced
+- 1 tbsp grated fresh ginger
+- 1 cup crushed canned tomatoes
+- ½ cup tomato purée
+- 1 tsp ground cumin
+- 1 tsp garam masala
+- ¼ tsp turmeric
+- ⅛–¼ tsp cayenne, to taste
+- ½ tsp dried fenugreek leaves, crushed (home choice)
+- ½ cup heavy cream
+- ½ tsp fine salt, then to taste
+
+**Cumin rice**
+
+- ¾ cup basmati rice, rinsed
+- 1½ cups water, or amount specified by rice package
+- 1 tbsp butter
+- 1 tsp cumin seeds
+- ¼ tsp fine salt
+
+**Mango salad**
+
+- 1 large ripe mango, peeled and diced
+- 2 tbsp finely diced red onion
+- ¼ Thai green chili, finely minced, optional
+- 1 tsp avocado oil
+- ¼ tsp mustard seeds
+- 4 fresh curry leaves, washed and thoroughly dried
+- Pinch of fine salt
+
+**Method**
+
+1. Drain soaked urad and put in a saucepan with 4 cups fresh water. Bring to a boil, then simmer partly covered for 60–90 minutes, or until very soft, adding water to keep submerged. Do not proceed while the centers are firm. Add canned kidney beans for the final 10 minutes.
+2. In a separate heavy pan, melt 2 tbsp butter over medium heat. Soften onion for 6–8 minutes. Add garlic and ginger for 1 minute; stir in ground cumin, garam masala, turmeric, and cayenne for 20 seconds. Add tomatoes and purée and simmer 10 minutes, stirring.
+3. Transfer cooked lentils and beans with about 1 cup of their cooking liquid to the tomato mixture. Mash some against the side of the pan. Simmer gently for 20–30 minutes, stirring often and adding liquid as needed. Add fenugreek, cream, and salt; simmer gently 5 more minutes. Adjust thickness and seasoning.
+4. For rice, melt its tablespoon butter in a saucepan. Stir cumin seeds over medium heat for 30 seconds until fragrant. Add rice, water, and salt. Cook covered according to rice package directions, then rest off heat 5 minutes and fluff.
+5. For salad, heat avocado oil in a small pan over medium-low heat. Add mustard seeds and cover until they begin to pop. Turn off heat, carefully add dry curry leaves, and stand back from any sputtering. Cool the tempered oil, then toss it with mango, red onion, optional chili, and a pinch of salt.
+6. Serve dal with rice and cool mango salad alongside. Adjust chili cautiously: the fresh chili can be much hotter than the dal.
+
+**Recipe notes:** Whole black urad, dried fenugreek leaves, the mango tempering, and all proportions are home interpretations; the page only says black lentils and fenugreek. It mentions Kashmiri chili in its description but lists cayenne, used here. Canned kidney beans simplify the method. This is an untested reconstruction, not the chef’s recipe.
+
+**Delivered-meal reheating / serving notes:** Detailed reheating directions were not available in the retrieved public page. Follow the instructions on your delivered package; the home method below is not a reheating guide.
+
+
+<a id="meal-7503"></a>
+## Pumpkin Spice Cake Jar
+
+Chef: **BCakeNY by Miriam Milord** · [CookUnity source](https://www.cookunity.com/meals/ny-bcake-pumkin-spice-cake-jar-cpg)
+
+![Pumpkin Spice Cake Jar](images/7503.jpg)
+
+Photo from the CookUnity meal listing; the home recipe below is a reconstruction.
+
+**What the page establishes:** The page describes layers of spiced pumpkin cake and cream cheese frosting. Its ingredient list includes pumpkin purée, buttermilk, oil, egg, flour, butter, cream cheese, powdered sugar, and warm spices.
+
+**Published ingredient names** (commercial subingredients omitted; duplicates removed): Ginger Powder; Canola Oil; Pumpkin Puree; White Vinegar; Clove; Sugar; Cinnamon; Egg; Cooking Spray; Baking Powder; Baking Soda; Buttermilk; Butter; All Purpose Flour; Vanilla Extract; Nutmeg; Sugar, Powdered, 10X; Iodized Salt; Cream Cheese.
+
+**Delivered-meal nutrition:** Portion: not published; Calories: 660 kcal; Protein: 6 g; Carbohydrate: 71 g; Fat: 40 g; Sugar: not published.
+
+**Page allergen statement:** Contains milk, wheat, eggs, soybeans.
+
+**Source note:** Public New York listing. Portion weight, sugar, and detailed reheating instructions were not available in the retrieved page; nutrition is for this published listing, not the home recipe.
+
+### Estimated home recipe — not a published chef recipe
+
+**Yield:** 6 small dessert jars, about 8 oz capacity each · **Time:** About 55 minutes active/baking time, plus complete cooling and 30 minutes chilling
+
+**Pumpkin cake**
+
+- 1 cup (125 g) all-purpose flour
+- ½ tsp baking powder
+- ¼ tsp baking soda
+- 1 tsp ground cinnamon
+- ¼ tsp ground ginger
+- ¼ tsp ground nutmeg
+- Pinch of ground cloves
+- ¼ tsp fine salt
+- ¾ cup (170 g) plain pumpkin purée, not pie filling
+- ½ cup (100 g) granulated sugar
+- ⅓ cup neutral oil
+- 1 large egg
+- ¼ cup buttermilk
+- 1 tsp vanilla extract
+- Oil or cooking spray for the baking pan
+
+**Cream cheese frosting**
+
+- 6 oz (170 g) cream cheese, softened
+- 3 tbsp (42 g) unsalted butter, softened
+- ¾ cup (90 g) powdered sugar, sifted
+- ½ tsp vanilla extract
+
+**Method**
+
+1. Heat oven to 350°F. Lightly grease an 8-inch square metal baking pan and line its base with parchment. Whisk flour, baking powder, baking soda, spices, and salt in a bowl.
+2. In a second bowl, whisk pumpkin, granulated sugar, oil, egg, buttermilk, and vanilla until smooth. Fold in dry ingredients just until no flour pockets remain. Spread evenly in the pan.
+3. Bake 22–30 minutes, checking the center with a toothpick; it should emerge without wet batter. Baking time is an estimate, so use this doneness check. Let cool 15 minutes in the pan, then transfer to a rack and cool completely.
+4. Beat softened butter and cream cheese until smooth. Add powdered sugar gradually, then vanilla, and beat just until creamy. If loose, chill briefly before assembling; do not frost warm cake.
+5. Cut cooled cake into small cubes. Divide half among six clean dessert jars or glasses, spoon on half the frosting, and repeat. Chill for 30 minutes before serving. Bake the cake in the pan, not in the serving jars. Keep assembled jars refrigerated; these are fresh desserts, not shelf-stable preserves.
+
+**Recipe notes:** Original, untested small-batch interpretation; cake-to-frosting ratio and baking formula are estimated. The public label includes vinegar, but this home version relies on buttermilk and omits separate vinegar. Yield and nutrition are not matched to the commercial jar.
+
+**Delivered-meal reheating / serving notes:** The public listing tags this dessert as eaten cold. Detailed serving instructions were not available; follow your package directions.
+
+
+<a id="meal-10111091"></a>
+## Espresso Brown Butter Chocolate Chip Cookie
+
+Chef: **Aarthi Sampath** · [CookUnity source](https://www.cookunity.com/meals/ny-sampath-espresso-brown-butter-chocolate-chip-cookie)
+
+![Espresso Brown Butter Chocolate Chip Cookie](images/10111091.jpg)
+
+Photo from the CookUnity meal listing; the home recipe below is a reconstruction.
+
+**What the page establishes:** The page identifies browned butter, espresso, chocolate, and a small amount of white miso. The ingredient list names both brown and white sugar, egg, flour, baking soda, vanilla paste, and salt flakes.
+
+**Published ingredient names** (commercial subingredients omitted; duplicates removed): Miso Paste; Sugar; Egg; Baking Soda; Butter; All Purpose Flour; Brown Sugar; Semi Sweet Chocolate Pistoles; Vanilla Paste; Salt Flakes; Instant Expresso Coffee.
+
+**Delivered-meal nutrition:** Portion: not published; Calories: 363 kcal; Protein: 6 g; Carbohydrate: 47 g; Fat: 18.6 g; Sugar: not published.
+
+**Page allergen statement:** Contains milk, soybeans, eggs, wheat.
+
+**Source note:** Public New York listing. Portion weight, sugar, and detailed reheating instructions were not available in the retrieved page; nutrition is for this published listing, not the home recipe.
+
+### Estimated home recipe — not a published chef recipe
+
+**Yield:** 12 medium cookies · **Time:** About 45 minutes, plus 1 hour chilling
+
+**Cookie dough**
+
+- ½ cup (113 g) unsalted butter
+- Water as needed to restore browned butter to 113 g after cooling
+- ½ cup (100 g) packed light brown sugar
+- ¼ cup (50 g) granulated sugar
+- 1 tbsp white miso
+- 1 large egg
+- 1 tsp vanilla paste or vanilla extract
+- 2 tsp instant espresso powder
+- 1¼ cups (155 g) all-purpose flour
+- ½ tsp baking soda
+- ¾ cup (130 g) semisweet chocolate chunks or chips
+- Small pinch flaky salt for topping, optional
+
+**Method**
+
+1. Melt butter in a light-colored saucepan over medium-low heat, stirring often. Continue until the milk solids turn golden brown and smell toasted, about 5–8 minutes. Immediately scrape into a heatproof bowl, including browned bits. Cool until no longer hot. Weigh and stir in enough water to restore the total to 113 g; do not add water to hot fat.
+2. Whisk cooled browned butter with both sugars and miso. Whisk in egg, vanilla, and espresso powder. Separately mix flour and baking soda, then fold into the wet mixture until just combined. Fold in chocolate. Cover and refrigerate at least 1 hour until firm enough to scoop.
+3. Heat oven to 350°F. Line two baking sheets with parchment. Divide dough into 12 equal balls and arrange six per sheet with at least 2 inches between them. Add a tiny pinch of flaky salt if desired; miso already contributes salt.
+4. Bake one sheet at a time for 10–13 minutes until the edges are golden and set and the centers no longer look wet, checking early because cookie size and ovens vary. Rest on the baking sheet for 10 minutes before moving to a rack. Repeat with the other sheet.
+
+**Recipe notes:** All amounts, the butter-water adjustment, chilling, size, and baking time are original untested estimates. The description says dark chocolate; the New York ingredient list specifies semisweet chocolate, used here. Miso brands vary in saltiness. This is not Aarthi Sampath’s published formula and does not reproduce the delivered cookie’s nutrition.
+
+**Delivered-meal reheating / serving notes:** Detailed reheating directions were not available in the retrieved public page. Follow the instructions on your delivered package; the home method below is not a reheating guide.
 
 ## Source and preparation notes
 
-The complete ingredient-label text, including commercial subingredients, is preserved in `source-details.json`. Cooking directions above are independently written. Reheating directions apply to the original delivered meals; their short heating times should not be used as from-scratch cooking times. CookUnity gives a shared-facility notice for milk, eggs, fish, shellfish, tree nuts, peanuts, wheat/gluten, soy, and sesame. Ingredient labels on the products you buy govern your home version.
+Available ingredient-label text is preserved in `source-details.json`; newer public listings provide ingredient names only, without commercial subingredients. Missing nutrition fields are marked not published. Cooking directions above are independently written. Reheating directions apply to the original delivered meals; their short heating times should not be used as from-scratch cooking times. CookUnity gives a shared-facility notice for milk, eggs, fish, shellfish, tree nuts, peanuts, wheat/gluten, soy, and sesame. Ingredient labels on the products you buy govern your home version.
